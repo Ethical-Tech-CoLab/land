@@ -21,6 +21,9 @@ Escape or the Close button.
 
 Open [uncommon-room.html](./uncommon-room.html) directly in a modern browser.
 All styling and scripts are inline; no local server or dependencies are required.
+The envelope scales with viewport height so the opened card, event text, and RSVP
+controls fit standard desktop and portrait-phone screens. Very short windows or
+enlarged text can scroll rather than clipping the invitation.
 
 ## Publish with GitHub Pages
 
@@ -47,7 +50,8 @@ will be published by GitHub Pages.
    time, location, hosts, and RSVP link. Adjust the colors and styling as needed.
 3. Keep the HTML, CSS, and JavaScript self-contained so the invite remains usable
    as a standalone file.
-4. Preview the page on desktop and mobile, and check opening, closing, keyboard
+4. Preview the page on desktop and mobile. Check that the opened invitation fits
+   the viewport without clipping text, and verify opening, closing, keyboard
    interaction, and the RSVP destination.
 5. Add it to the table above with its source link and URL:
    `https://ethical-tech-colab.github.io/land/your-event.html`.
