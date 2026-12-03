@@ -19,6 +19,10 @@ Escape or the Close button. Event details appear half a second after the envelop
 animation finishes; reduced-motion preferences skip the animation and delay.
 The maroon RSVP button turns black on hover.
 
+For email invitations, use the [static envelope image](https://ethical-tech-colab.github.io/land/assets/uncommon-room-email-envelope.png)
+and link it to [the invitation page](https://ethical-tech-colab.github.io/land/uncommon-room.html)
+so recipients can open the interactive version.
+
 ## Preview locally
 
 Open [uncommon-room.html](./uncommon-room.html) directly in a modern browser.
