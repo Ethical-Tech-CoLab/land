@@ -23,6 +23,11 @@ For email invitations, use the [static envelope image](https://ethical-tech-cola
 and link it to [the invitation page](https://ethical-tech-colab.github.io/land/uncommon-room.html)
 so recipients can open the interactive version.
 
+The invitation page also uses this image for Open Graph and X/Twitter large-image
+social previews. Share the invitation page URL, rather than the PNG URL, to get a
+clickable preview of the event. Social platforms cache previews, so an existing
+preview may need to be refreshed using that platform's link-preview tools.
+
 ## Preview locally
 
 Open [uncommon-room.html](./uncommon-room.html) directly in a modern browser.
