@@ -15,7 +15,9 @@ page; this repository does not collect RSVPs.
 The Uncommon Room page includes an interactive envelope, event details, and an
 **Accept Invitation** link to the event on Luma. It supports mouse, touch, and
 keyboard interaction: open with Enter or Space on the envelope, and close with
-Escape or the Close button.
+Escape or the Close button. Event details appear half a second after the envelope
+animation finishes; reduced-motion preferences skip the animation and delay.
+The maroon RSVP button turns black on hover.
 
 ## Preview locally
 
